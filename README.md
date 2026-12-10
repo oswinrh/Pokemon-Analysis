@@ -100,7 +100,7 @@ An internet connection is required to retrieve the source datasets.
 - [x] Final dataset validation
 - [ ] Exploratory data analysis
   - [x] Generational and regional diversity
-  - [ ] Elemental type diversity
+  - [x] Elemental type diversity
   - [ ] Physical characteristics
   - [ ] Pokémon classification
   - [ ] Gender demographics
